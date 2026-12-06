@@ -1,0 +1,1 @@
+Write a one-line entry for the make.fun competition "Your Cat's Name and Why It's Called That: One Line": a cat's name and the real reason behind it, in a single line of plain text, 1 to 280 characters. The program writes the line to /output/entry.txt.
